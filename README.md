@@ -35,7 +35,11 @@ shared under the same licence.*
 
 ## Pitch video
 
-[![Salamtak pitch video: the problem, a live walkthrough of the app, and where it goes next](docs/pitch_video_thumb.jpg)](https://media.githubusercontent.com/media/plitip/Salamtak/main/docs/salamtak_pitch_video.mp4)
+
+
+https://github.com/user-attachments/assets/a6283b8d-1a4f-4966-b4c8-a17f2b71994e
+
+
 
 *Our 3-minute hackathon pitch: why worker safety in Qatar needs this, a walkthrough of the live app, and where it goes
 next. [Watch or download the video](https://media.githubusercontent.com/media/plitip/Salamtak/main/docs/salamtak_pitch_video.mp4). The opening clip is from a YouTube Short by
