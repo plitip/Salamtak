@@ -33,6 +33,14 @@ report to your supervisor now." Red boxes are High hazards; the strip at the bot
 Michael Coghlan, CC BY-SA 2.0, via Wikimedia Commons (see `examples/qatar_test/CREDITS.md`); the annotated version is
 shared under the same licence.*
 
+## Pitch video
+
+[![Salamtak pitch video: the problem, a live walkthrough of the app, and where it goes next](docs/pitch_video_thumb.jpg)](docs/salamtak_pitch_video.mp4)
+
+*Our 3-minute hackathon pitch: why worker safety in Qatar needs this, a walkthrough of the live app, and where it goes
+next. [Watch or download the video](docs/salamtak_pitch_video.mp4). The opening clip is from a YouTube Short by
+@jjsafetyllc, shown to illustrate the problem.*
+
 ## How it works
 
 **No LLM anywhere in the pipeline.** Two vision models find objects, and a plain-Python rules engine decides what is
