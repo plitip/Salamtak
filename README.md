@@ -35,10 +35,10 @@ shared under the same licence.*
 
 ## Pitch video
 
-[![Salamtak pitch video: the problem, a live walkthrough of the app, and where it goes next](docs/pitch_video_thumb.jpg)](docs/salamtak_pitch_video.mp4)
+[![Salamtak pitch video: the problem, a live walkthrough of the app, and where it goes next](docs/pitch_video_thumb.jpg)](https://media.githubusercontent.com/media/plitip/Salamtak/main/docs/salamtak_pitch_video.mp4)
 
 *Our 3-minute hackathon pitch: why worker safety in Qatar needs this, a walkthrough of the live app, and where it goes
-next. [Watch or download the video](docs/salamtak_pitch_video.mp4). The opening clip is from a YouTube Short by
+next. [Watch or download the video](https://media.githubusercontent.com/media/plitip/Salamtak/main/docs/salamtak_pitch_video.mp4). The opening clip is from a YouTube Short by
 @jjsafetyllc, shown to illustrate the problem.*
 
 ## How it works
